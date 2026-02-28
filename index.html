@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doğaç | AI Strategy & Content Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <main id="main-container">
+        
+        <section id="hero">
+            <div class="glass-panel hero-card fade-in">
+                <h1 class="neon-text">DOĞAÇ</h1>
+                <div class="typewriter-container">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </div>
+                <a href="#about" class="cta-button">Kapasiteyi Keşfet</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="about-container glass-panel fade-in">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Nöral Kapasite & Vizyon</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Ben <strong>Doğaç</strong>. Karmaşık verileri stratejik içeriklere, fikirleri ise dijital gerçekliklere dönüştüren bir <strong>AI Content Strategist</strong> ve <strong>Geliştiriciyim</strong>.</p>
+                        <p>Modern web teknolojilerini yapay zeka optimizasyonu ile birleştirerek, sadece görsel değil, fonksiyonel ve gelecek odaklı projeler inşa ediyorum.</p>
+                        <ul class="specialties">
+                            <li>⚡ Prompt Engineering & AI Model Tuning</li>
+                            <li>🎨 Glassmorphism & Modern UI Tasarımı</li>
+                            <li>📈 Stratejik İçerik ve İş Akışı Optimizasyonu</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title fade-in">Proje Galerisi</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card glass-panel fade-in">
+                    <div class="card-content">
+                        <h3>Diamond-Hub-PRO</h3>
+                        <p>Yapay zeka stratejileri ve içerik yönetimi için geliştirilmiş üst düzey kurumsal mimari.</p>
+                        <div class="tech-stack">
+                            <span>#AI</span> <span>#Strategy</span> <span>#Corporate</span>
+                        </div>
+                        <div class="privacy-badge">
+                            <span class="lock-icon">🔒</span> Gizlilik Sözleşmesi (NDA) Kapsamında
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-panel fade-in">
+                    <div class="card-content">
+                        <h3>Neural Interface</h3>
+                        <p>Kullanıcı deneyimini makine öğrenmesi ile optimize eden modern ve stratejik arayüz analizi.</p>
+                        <div class="tech-stack">
+                            <span>#Neural</span> <span>#Analysis</span> <span>#ML</span>
+                        </div>
+                        <div class="privacy-badge">
+                            <span class="lock-icon">🔒</span> Erişim Talebe Bağlıdır
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title fade-in">Neural Tech Stack</h2>
+            <div class="skills-container">
+                <div class="skill-item glass-panel fade-in">
+                    <div class="skill-info"><span>Prompt Engineering</span><span>95%</span></div>
+                    <div class="progress-bar"><div class="progress-fill turquoise" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item glass-panel fade-in">
+                    <div class="skill-info"><span>UI/UX & Web Design</span><span>85%</span></div>
+                    <div class="progress-bar"><div class="progress-fill sunset" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item glass-panel fade-in">
+                    <div class="skill-info"><span>AI Strategy & Content</span><span>90%</span></div>
+                    <div class="progress-bar"><div class="progress-fill turquoise" style="width: 90%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="glass-panel contact-card fade-in">
+                <h2 class="section-title">YENİ BİR STRATEJİ BAŞLATALIM</h2>
+                <p style="margin-bottom: 30px; color: #cbd5e0; font-size: 1.1rem; line-height: 1.6;">
+                    Mesajınız doğrudan nöral ağlarıma iletilecek. Profesyonel iş birliği ve projeleriniz için <strong>Bionluk</strong> üzerinden güvenle iletişime geçebilirsiniz.
+                </p>
+                
+                <a href="https://bionluk.com/diamondlab" target="_blank" class="submit-btn" style="text-decoration: none; display: inline-block; padding: 18px 45px; font-size: 1.1rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;">
+                    BİONLUK'TAN MESAJ GÖNDER
+                </a>
+
+                <div class="social-hub">
+                    <a href="https://github.com/dogac" target="_blank" class="social-icon">GitHub</a>
+                    <a href="https://linkedin.com/in/dogac" target="_blank" class="social-icon">LinkedIn</a>
+                </div>
+            </div>
+            <footer class="final-footer">
+                <p>© 2026 | Diamond Lab Neural Architecture</p>
+            </footer>
+        </section>
+
+    </main>
+
+    <script>
+        // Parçacık Animasyonu (Canvas)
+        const canvas = document.getElementById('particleCanvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        let particlesArray = [];
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.5 - 0.25;
+                this.speedY = Math.random() * 0.5 - 0.25;
+                this.color = Math.random() > 0.5 ? '#00f5ff' : '#ff8c42';
+            }
+            update() {
+                this.x += this.speedX; this.y += this.speedY;
+                if (this.x > canvas.width || this.x < 0) this.speedX *= -1;
+                if (this.y > canvas.height || this.y < 0) this.speedY *= -1;
+            }
+            draw() {
+                ctx.fillStyle = this.color; ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2); ctx.fill();
+            }
+        }
+        function init() { for (let i = 0; i < 80; i++) { particlesArray.push(new Particle()); } }
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update(); particlesArray[i].draw();
+            }
+            requestAnimationFrame(animate);
+        }
+        init(); animate();
+
+        // Daktilo Efekti
+        const textElement = document.getElementById('typewriter');
+        const phrases = ['AI Content Strategist', 'Prompt Engineering Expert', 'Full-Stack Developer'];
+        let i = 0, j = 0, isDeleting = false;
+        function loop() {
+            let current = phrases[i];
+            if (isDeleting) { textElement.innerHTML = current.substring(0, j-1); j--; }
+            else { textElement.innerHTML = current.substring(0, j+1); j++; }
+            if (!isDeleting && j === current.length) { isDeleting = true; setTimeout(loop, 2000); return; }
+            if (isDeleting && j === 0) { isDeleting = false; i = (i + 1) % phrases.length; }
+            setTimeout(loop, isDeleting ? 50 : 150);
+        }
+        loop();
+    </script>
+</body>
+</html>
